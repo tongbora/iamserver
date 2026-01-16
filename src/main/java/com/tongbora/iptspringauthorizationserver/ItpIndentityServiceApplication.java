@@ -4,10 +4,10 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class IptSpringAuthorizationServerApplication {
+public class ItpIndentityServiceApplication {
 
     public static void main(String[] args) {
-        SpringApplication.run(IptSpringAuthorizationServerApplication.class, args);
+        SpringApplication.run(ItpIndentityServiceApplication.class, args);
     }
 
 }
